@@ -13,7 +13,6 @@ export default function ArticleCard({ article, index }: { article: Article; inde
         <span>{article.date}</span>
         <span>{article.readTime}</span>
       </div>
-      <span className="sample-note">Replace with your published article</span>
     </article>
   );
 }

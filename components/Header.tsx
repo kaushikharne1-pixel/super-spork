@@ -11,10 +11,10 @@ export default function Header() {
         <span className="brand-mark">KH.</span>
         <span className="brand-name">KAUSHIK M. HARNE</span>
       </a>
-      <button className="menu-toggle" onClick={() => setOpen(!open)} aria-label="Toggle navigation">
+      <button className="menu-toggle" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="primary-navigation" aria-label="Toggle navigation">
         {open ? "Close" : "Menu"}
       </button>
-      <nav className={open ? "nav-links nav-open" : "nav-links"}>
+      <nav id="primary-navigation" className={open ? "nav-links nav-open" : "nav-links"} aria-label="Primary navigation">
         <a href="#about" onClick={() => setOpen(false)}>About</a>
         <a href="#writing" onClick={() => setOpen(false)}>Writing</a>
         <a href="#themes" onClick={() => setOpen(false)}>Themes</a>

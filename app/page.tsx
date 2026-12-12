@@ -65,7 +65,6 @@ export default function Home() {
           <div className="article-grid">
             {articles.map((article, index) => <ArticleCard key={article.id} article={article} index={index} />)}
           </div>
-          <p className="editor-note">The cards above are editable sample entries. Add your own published articles in <code>data/articles.ts</code>.</p>
         </section>
 
         <section className="themes-section" id="themes">
