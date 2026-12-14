@@ -35,6 +35,54 @@ export default function Home() {
           </div>
         </section>
 
+        <section className="motion-section" aria-labelledby="motion-title">
+          <div className="motion-heading">
+            <div>
+              <div className="section-kicker">A FEW IDEAS IN MOTION</div>
+              <h2 id="motion-title">Stories don’t sit <em>still.</em></h2>
+            </div>
+            <p>Small, looping visual notes on the things<br />that keep us curious.</p>
+          </div>
+          <div className="motion-grid">
+            <article className="motion-card">
+              <div className="motion-scene scene-pages" aria-hidden="true">
+                <span className="scene-glow" />
+                <span className="scene-page page-back" />
+                <span className="scene-page page-front" />
+                <span className="scene-line line-one" />
+                <span className="scene-line line-two" />
+                <span className="scene-line line-three" />
+                <span className="scene-caption">A mind in motion</span>
+              </div>
+              <div className="motion-card-label"><span>01 / READING</span><span>Open a new page ↗</span></div>
+            </article>
+            <article className="motion-card">
+              <div className="motion-scene scene-orbit" aria-hidden="true">
+                <span className="orbit-glow" />
+                <span className="scene-orbit-ring ring-one" />
+                <span className="scene-orbit-ring ring-two" />
+                <span className="orbit-core">?</span>
+                <span className="orbit-dot dot-one" />
+                <span className="orbit-dot dot-two" />
+                <span className="orbit-dot dot-three" />
+                <span className="scene-caption">Stay curious</span>
+              </div>
+              <div className="motion-card-label"><span>02 / QUESTIONS</span><span>Look a little closer ↗</span></div>
+            </article>
+            <article className="motion-card">
+              <div className="motion-scene scene-sunrise" aria-hidden="true">
+                <span className="sunrise-glow" />
+                <span className="scene-sun" />
+                <span className="sunrise-horizon horizon-one" />
+                <span className="sunrise-horizon horizon-two" />
+                <span className="sunrise-horizon horizon-three" />
+                <span className="scene-caption">Room to grow</span>
+              </div>
+              <div className="motion-card-label"><span>03 / POSSIBILITY</span><span>Imagine what’s next ↗</span></div>
+            </article>
+          </div>
+        </section>
+
         <section className="intro-strip" id="about">
           <div className="section-kicker">01 / THE PERSON</div>
           <div className="intro-content">
