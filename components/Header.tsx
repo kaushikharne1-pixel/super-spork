@@ -17,6 +17,7 @@ export default function Header() {
       <nav id="primary-navigation" className={open ? "nav-links nav-open" : "nav-links"} aria-label="Primary navigation">
         <a href="#about" onClick={() => setOpen(false)}>About</a>
         <a href="#writing" onClick={() => setOpen(false)}>Writing</a>
+        <a href="#marathi-writing" onClick={() => setOpen(false)}>Marathi</a>
         <a href="#themes" onClick={() => setOpen(false)}>Themes</a>
         <a href="#contact" className="nav-contact" onClick={() => setOpen(false)}>Get in touch ↗</a>
       </nav>

@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import ArticleCard from "@/components/ArticleCard";
+import MarathiArticles from "@/components/MarathiArticles";
 import { articles } from "@/data/articles";
 
 export default function Home() {
@@ -70,12 +71,15 @@ export default function Home() {
               <div className="motion-card-label"><span>02 / QUESTIONS</span><span>Look a little closer ↗</span></div>
             </article>
             <article className="motion-card">
-              <div className="motion-scene scene-sunrise" aria-hidden="true">
-                <span className="sunrise-glow" />
-                <span className="scene-sun" />
-                <span className="sunrise-horizon horizon-one" />
-                <span className="sunrise-horizon horizon-two" />
-                <span className="sunrise-horizon horizon-three" />
+              <div className="motion-scene scene-growth" aria-hidden="true">
+                <img
+                  className="scene-growth-photo"
+                  src="/images/growing-seedlings.jpg"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span className="scene-photo-credit">Photo: Markus Spiske / Unsplash</span>
                 <span className="scene-caption">Room to grow</span>
               </div>
               <div className="motion-card-label"><span>03 / POSSIBILITY</span><span>Imagine what’s next ↗</span></div>
@@ -114,6 +118,8 @@ export default function Home() {
             {articles.map((article, index) => <ArticleCard key={article.id} article={article} index={index} />)}
           </div>
         </section>
+
+        <MarathiArticles />
 
         <section className="themes-section" id="themes">
           <div className="section-kicker">03 / AREAS OF INTEREST</div>
